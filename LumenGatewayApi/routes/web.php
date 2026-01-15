@@ -30,3 +30,12 @@
     $router->put('/books/{book}', 'BookController@update');
     $router->patch('/books/{book}', 'BookController@update');
     $router->delete('/books/{book}', 'BookController@destroy');
+
+    /**
+    * Auth routes
+    */
+    $router->post('/auth/register', 'AuthController@register');
+    $router->post('/auth/login', 'AuthController@login');
+    $router->get('/auth/me', 'AuthController@me');
+    $router->post('/auth/refresh', 'AuthController@refresh');
+    $router->post('/auth/logout', 'AuthController@logout');
